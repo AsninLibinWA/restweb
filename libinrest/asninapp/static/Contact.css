@@ -1,0 +1,93 @@
+.header
+{
+   display:flex;
+   border:2px blueviolet;
+   padding:10px;
+   background:black;
+   position:fixed;
+   width:100%;
+   top:0;
+   left:0;
+   justify-content: space-evenly;
+
+}
+body
+{
+    background-image:url('restaurant.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+
+h1
+{
+    font-size: 160px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color: white;
+}
+#de1
+{
+    font-size: 60px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:aqua;
+}
+#de2
+{
+    font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:bisque;
+}
+#de3
+{
+     font-size: 60px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:aqua;
+}
+#de4
+{
+     font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:bisque
+}
+#de5
+{
+     font-size: 60px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:aqua;
+}
+#de6
+{
+    font-size: 40px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:bisque;
+}
+footer
+{
+    position:fixed;
+    bottom:0;
+    background:yellowgreen;
+    width: 100%;
+    left:0;
+    justify-content:space-evenly;
+}

@@ -1,0 +1,66 @@
+.header
+{
+   display:flex;
+   border:2px blueviolet;
+   padding:10px;
+   background:black;
+   position:fixed;
+   width:100%;
+   top:0;
+   left:0;
+   justify-content: space-evenly;
+
+}
+body
+{
+    background-image:url('restaurant.jpg');
+    background-size: cover;
+    background-repeat: no-repeat;
+    background-position: center;
+}
+h1
+{
+    font-size: 100px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color: blueviolet;
+}
+h2
+{
+    font-size: 28px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: left;
+    line-height: 2;
+    color:blue;
+}
+#id1
+{
+    font-size: 50px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: center;
+    line-height: 2;
+    color:blue;
+}
+#id2
+{
+    font-size: 28px;
+    font-weight: bold;
+    font-style: oblique;
+    text-align: center;
+    line-height: 2;
+    color:blue;
+}
+
+footer
+{
+    position:fixed;
+    bottom:0;
+    background:yellowgreen;
+    width: 100%;
+    left:0;
+    justify-content:space-evenly;
+}
