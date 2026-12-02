@@ -568,10 +568,11 @@ footer
 ```
 
 ## OUTPUT:
-![alt text](<../../../Screenshot (58).png>)
-![alt text](<../../../Screenshot (59).png>)
-![alt text](<../../../Screenshot (60).png>)
-![alt text](<../../../Screenshot (61).png>)
+![alt text](<Screenshot (58).png>)
+![alt text](<Screenshot (59).png>)
+![alt text](<Screenshot (60).png>)
+![alt text](<Screenshot (61).png>)
+
 
 ## RESULT:
 The program for designing static Restaurant website using HTML and CSS is completed successfully.
